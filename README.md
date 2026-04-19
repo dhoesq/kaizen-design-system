@@ -6,6 +6,12 @@
 
 ---
 
+## About This Brand
+
+Kaizen AI Lab is an AI consulting firm that helps mid-market businesses ($5M–$100M revenue) implement AI the right way — with compliance built in, not bolted on. The current website (kaizenailab.com) is a multi-section marketing site built with Astro and Tailwind CSS. It uses a clean teal-and-gold palette over alternating light and dark sections, with full-bleed background images behind gradient overlays. The design is modern and confident but intentionally approachable — no dark-mode-dev-tool aesthetic, no overwhelming tech jargon. Think of it as a premium consulting firm that happens to be deeply technical, not a tech company trying to look professional. The brand voice is direct, warm, and a little witty. Headlines are punchy and human ("Everyone's Got an AI Guy. We're His."), body copy is clear and conversational, and the overall feel should land somewhere between a top-tier law firm site and a sharp SaaS landing page. Simple, clean, trustworthy — the kind of site a CEO or General Counsel would take seriously without needing a translator. When designing new pages or assets for Kaizen, lean toward whitespace, readable type, and restrained use of color. Let the teal and gold do the work. Avoid gradients-on-gradients, neon accents, or anything that screams "AI startup." We're operators who use AI, not AI people who discovered business.
+
+---
+
 ## 1. Brand Identity
 
 **Tagline:** "Everyone's Got an AI Guy. We're His."
